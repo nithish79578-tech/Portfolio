@@ -530,6 +530,9 @@ body {
 
 @media only screen and (min-width: 320px) and (max-width: 730px) {
 
+    .navbar{
+        display: none;
+    }
 
     .navbar-nav {
         gap: 2px;
